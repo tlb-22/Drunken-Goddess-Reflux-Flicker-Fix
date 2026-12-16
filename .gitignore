@@ -1,0 +1,19 @@
+# Generated archives, native game data and build output
+*.zip
+*.pak
+*.utoc
+*.ucas
+*.sav
+*.ini
+*.log
+*.etl
+*.csv
+*.exe
+*.dll
+*.wasm
+target/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+__pycache__/
