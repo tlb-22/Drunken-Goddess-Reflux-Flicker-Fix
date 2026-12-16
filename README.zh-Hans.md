@@ -5,7 +5,7 @@
   <strong>简体中文</strong>
 </p>
 
-修复[《酒鬼女神的酒诡》](https://store.steampowered.com/app/4150720/)中选中酒杯后、等待碰杯时画面反复闪黑的问题。
+在 **VMware Fusion** 中运行[《酒鬼女神的酒诡》](https://store.steampowered.com/app/4150720/)时，选中酒杯后、等待碰杯期间，画面可能会反复闪黑。本补丁用于修复这一问题。
 
 这是一个非官方补丁生成器，在浏览器中离线运行，不会改动游戏原文件或存档。
 

@@ -5,7 +5,7 @@
   <a href="README.zh-Hans.md">简体中文</a>
 </p>
 
-Fixes the black flashes that can appear after you select a glass in [Drunken Goddess Reflux](https://store.steampowered.com/app/4150720/) while you wait for the toast.
+When playing [Drunken Goddess Reflux](https://store.steampowered.com/app/4150720/) in **VMware Fusion**, the screen may flash black after you select a glass while waiting for the toast. This patch fixes that issue.
 
 This unofficial patch generator runs offline in your browser and leaves the original game files and saves untouched.
 
